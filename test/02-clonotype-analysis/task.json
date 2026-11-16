@@ -26,15 +26,15 @@
         },
         "n_total": {
           "type": "absolute",
-          "value": 100
+          "value": 10
         },
         "n_clonotypes": {
           "type": "absolute",
-          "value": 150
+          "value": 10
         },
         "max_clonotype": {
           "type": "absolute",
-          "value": 5
+          "value": 1
         }
       }
     },

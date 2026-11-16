@@ -64,7 +64,7 @@
         },
         "cluster_fraction_ratio": {
           "type": "absolute",
-          "value": 0.5
+          "value": 0.1
         }
       }
     },

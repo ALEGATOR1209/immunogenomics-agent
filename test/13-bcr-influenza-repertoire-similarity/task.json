@@ -132,11 +132,11 @@
       "tolerances": {
         "shared_post_vaccination_09": {
           "type": "absolute",
-          "value": 8
+          "value": 4
         },
         "correlation_value": {
           "type": "absolute",
-          "value": 0.2
+          "value": 0.05
         }
       }
     },

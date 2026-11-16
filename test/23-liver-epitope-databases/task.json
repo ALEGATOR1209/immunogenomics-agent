@@ -101,7 +101,7 @@
       "tolerances": {
         "respiratory_infection_t_cells_proportion": {
           "type": "absolute",
-          "value": 0.03
+          "value": 0.005
         }
       }
     },
